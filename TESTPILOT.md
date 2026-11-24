@@ -1,0 +1,9 @@
+repo: RolandChiranjeevi/fantastic-octo-dollop
+base: main
+mode-max: local
+branch-prefix: testpilot/
+tests-dir: e2e/tests
+allowed-new-paths: [e2e/tests/]
+never-touch: [e2e/support/]
+max-files: 40
+max-lines: 3000
