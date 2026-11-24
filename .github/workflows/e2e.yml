@@ -12,3 +12,7 @@ jobs:
       - run: npm install
       - run: npx playwright install --with-deps chromium
       - run: npx playwright test
+        env:
+          # saucedemo's public demo user, printed on its login page; not a secret
+          SAUCE_USER: standard_user
+          SAUCE_PASSWORD: secret_sauce
