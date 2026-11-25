@@ -7,3 +7,4 @@ allowed-new-paths: [e2e/tests/]
 never-touch: [e2e/support/]
 max-files: 40
 max-lines: 3000
+logged-in: yes                # playwright.config.ts starts every spec outside e2e/tests/login already signed in
