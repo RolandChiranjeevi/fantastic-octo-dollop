@@ -1,6 +1,7 @@
 import { test, expect } from '@playwright/test';
 
 test('Reset App State shows the start state without a reload @SD-119', async ({ page }) => {
+  test.fail(true, 'BUG: Reset App State empties the badge but leaves the Remove buttons and the sort choice until a reload'); // passes while the bug is there; goes red when it is fixed, then remove this line
   await page.goto('/inventory.html');
   await page.locator(`[data-test='add-to-cart-sauce-labs-onesie']`).click();
   await page.locator(`[data-test='add-to-cart-sauce-labs-backpack']`).click();

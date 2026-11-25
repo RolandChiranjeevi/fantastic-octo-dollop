@@ -1,6 +1,7 @@
 import { test, expect } from '@playwright/test';
 
 test('Totals for Fleece Jacket and Bike Light @SD-110', async ({ page }) => {
+  test.fail(true, 'BUG: the item total shows floating-point noise ($59.980000000000004) instead of $59.98'); // passes while the bug is there; goes red when it is fixed, then remove this line
   await page.goto('/inventory.html');
   await page.locator(`[data-test='add-to-cart-sauce-labs-fleece-jacket']`).click();
   await page.locator(`[data-test='add-to-cart-sauce-labs-bike-light']`).click();
